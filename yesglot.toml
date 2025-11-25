@@ -1,0 +1,3 @@
+# yesglot configuration file
+        [workflow]
+        enabled = true
